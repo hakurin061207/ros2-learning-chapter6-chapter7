@@ -1,0 +1,11 @@
+# ROS 2 编译和日志文件夹 (不管它们在哪一层，统统忽略)
+build/
+install/
+log/
+
+# Python 缓存文件
+*.pyc
+__pycache__/
+
+# 开发工具生成的配置
+.vscode/
